@@ -1,0 +1,6 @@
+{
+  "name": "Progres Siłowy",
+  "description": "Dziennik treningu siłowego z historią ciągłości, śledzeniem progresji ciężaru i eksportem danych.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
